@@ -1,0 +1,17 @@
+.fade-in {
+  opacity: 0;
+  transform: translateY(75px);
+}
+.fade-in.show {
+  animation: fade-in-motion 250ms ease forwards;
+}
+@keyframes fade-in-motion {
+  0% {
+    opacity: 0;
+    transform: translateY(75px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
